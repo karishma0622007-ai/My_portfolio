@@ -34,6 +34,33 @@ p{color:#aaa;margin:12px 20px;line-height:1.6}
 <div class="box"><h3>My Skills</h3><ul><li>HTML & CSS</li><li>Learning JavaScript</li><li>Creative Design</li></ul></div>
 <div class="box"><h3>Contact</h3><p>Email: Karishma0622007@gmail.com<br>Instagram: <a href="https://instagram.com/karishmaa_vashishth">@karishmaa_vashishth</a><br>Location: India</p></div>
 <p style="padding:20px">© 2026 Karishma. Made with ❤️</p>     
-<button onclick="alert('Hi Karishma! Welcome to my website ❤️')" style="background:#ff2e88;color:#fff;padding:12px 22px;border:none;border-radius:25px;font-weight:bold;margin:10px">Click Me ✨</button>
+<button onclick="alert('Hi Karishma! Welcome to my website ❤️')" style="background:#ff2e88;color:#fff;padding:12px 22px;border:none;border-radius:25px;font-weight:bold;margin:10px">Click Me ✨</button1>
+<h2 style="text-align:center; margin-top:40px;">My Calculator 🧮</h2>
+<div style="max-width:280px; margin:20px auto; background:#1e1e1e; padding:15px; border-radius:15px;">
+<input id="calc" style="width:100%; height:50px; font-size:24px; text-align:right; border-radius:10px; border:none; padding:5px;" readonly>
+<div style="display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-top:10px;">
+<button onclick="add('7')" style="padding:15px; font-size:18px; border-radius:10px;">7</button>
+<button onclick="add('8')" style="padding:15px; font-size:18px; border-radius:10px;">8</button>
+<button onclick="add('9')" style="padding:15px; font-size:18px; border-radius:10px;">9</button>
+<button onclick="add('/')" style="padding:15px; font-size:18px; border-radius:10px; background:#ff9f0a;">/</button>
+<button onclick="add('4')" style="padding:15px; font-size:18px; border-radius:10px;">4</button>
+<button onclick="add('5')" style="padding:15px; font-size:18px; border-radius:10px;">5</button>
+<button onclick="add('6')" style="padding:15px; font-size:18px; border-radius:10px;">6</button>
+<button onclick="add('*')" style="padding:15px; font-size:18px; border-radius:10px; background:#ff9f0a;">*</button>
+<button onclick="add('1')" style="padding:15px; font-size:18px; border-radius:10px;">1</button>
+<button onclick="add('2')" style="padding:15px; font-size:18px; border-radius:10px;">2</button>
+<button onclick="add('3')" style="padding:15px; font-size:18px; border-radius:10px;">3</button>
+<button onclick="add('-')" style="padding:15px; font-size:18px; border-radius:10px; background:#ff9f0a;">-</button>
+<button onclick="add('0')" style="padding:15px; font-size:18px; border-radius:10px;">0</button>
+<button onclick="add('.')" style="padding:15px; font-size:18px; border-radius:10px;">.</button>
+<button onclick="document.getElementById('calc').value=''" style="padding:15px; font-size:18px; border-radius:10px; background:#ff3b30; color:white;">C</button>
+<button onclick="add('+')" style="padding:15px; font-size:18px; border-radius:10px; background:#ff9f0a;">+</button>
+</div>
+<button onclick="calcResult()" style="width:100%; margin-top:10px; padding:15px; font-size:20px; border-radius:10px; background:#34c759; color:white; border:none;">= Answer</button>
+</div>
+<script>
+function add(v){ document.getElementById('calc').value += v; }
+function calcResult(){ try{ document.getElementById('calc').value = eval(document.getElementById('calc').value); }catch(e){ document.getElementById('calc').value = 'Error'; } }
+                                                                                        </script>
 </body>
 </html>
