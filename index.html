@@ -62,36 +62,17 @@ p{color:#aaa;margin:12px 20px;line-height:1.6}
 function add(v){ document.getElementById('calc').value += v; }
 function calcResult(){ try{ document.getElementById('calc').value = eval(document.getElementById('calc').value); }catch(e){ document.getElementById('calc').value = 'Error'; } } 
 </script>  
-  <!-- Karishma's Kreatrix - Order Form -->
+  <!-- Karishma's Kreatrix - Order Form NEW -->
 <section id="order" style="padding:30px; background:#fff0f5; border-radius:20px; margin:20px; text-align:center; font-family:Arial;">
   <h2>✨ Order Your Poster ✨</h2>
   <p>Apna poster order karo - Starting @ Rs.99 💕</p>
   
-  <input id="name" placeholder="Tumhara Naam" style="padding:12px; width:90%; margin:8px; border-radius:10px; border:1px solid #ff8fab;"><br>
+  <p style="font-size:15px;">Birthday - Rs.99 | Couple - Rs.149 | Bestie - Rs.129</p>
   
-  <select id="type" style="padding:12px; width:90%; margin:8px; border-radius:10px; border:1px solid #ff8fab;">
-    <option>Birthday Poster - Rs.99</option>
-    <option>Couple Poster - Rs.149</option>
-    <option>Bestie Poster - Rs.129</option>
-    <option>Anniversary Poster - Rs.149</option>
-  </select><br>
+  <a href="https://wa.me/919759492930?text=Hi%20Karishma!%20Mujhe%20poster%20order%20karna%20hai%20💕" target="_blank" style="display:inline-block; padding:14px 30px; background:#25D366; color:white; border:none; border-radius:25px; font-size:18px; font-weight:bold; text-decoration:none;">Order on WhatsApp 📩</a>
   
-  <input id="msg" placeholder="Poster pe kya likhna hai?" style="padding:12px; width:90%; margin:8px; border-radius:10px; border:1px solid #ff8fab;"><br>
-  
-<a href="https://wa.me/919759492930?text=Hi%20Karishma!%20Mujhe%20poster%20order%20karna%20hai" target="_blank" style="display:inline-block; padding:12px 25px; background:#ff4d8d; color:white; border:none; border-radius:20px; font-size:16px; text-decoration:none;">Order on WhatsApp 📩</a>
-  
-  <p id="result" style="margin-top:10px; font-weight:bold;"></p>
+  <p style="margin-top:12px; color:#555;">Button dabate hi mera WhatsApp khul jayega!</p>
 </section>
-
-<script>
-function orderNow(){
-  let n = document.getElementById('name').value;
-  let t = document.getElementById('type').value;
-  let m = document.getElementById('msg').value;
-  if(n==""){ document.getElementById('result').innerText="Pehle apna naam to likh do! 🥺"; return; }
-  document.getElementById('result').innerText="Thank You "+n+"! 💕 Tumhara "+t+" order ready hai!";
-  let text = "Hi Karishma! Mujhe poster order karna hai. Naam: "+n+", Type: "+t+", Message: "+m;
-  window.open("https://wa.me/919759492930?text="+encodeURIComponent(text));
 }
 </body>
 </html>
